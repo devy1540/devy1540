@@ -1,8 +1,8 @@
-# 이력서 디자인 명세 · Circular Geometric v31
+# 이력서 디자인 명세 · Circular Geometric v32
 
-2026-12-07 · [공통 디자인 시스템](./design-system.md) · [콘텐츠 작성 기준](./resume-content.md)
+2026-12-08 · [공통 디자인 시스템](./design-system.md) · [콘텐츠 작성 기준](./resume-content.md)
 
-A4 이력서의 레이아웃과 인쇄 규격이다. 두 페이지에 걸친 적용 예시는 가상 인물과 가상 경력으로 구성했다. [PDF 보기](./assets/resume-content-example.pdf) · [HTML 소스](./assets/resume-content-example.html)
+v32는 기술 스택 분류와 작성 기준을 통합한 버전이다. A4 레이아웃과 인쇄 규격은 v31의 S2-A를 따른다. 두 페이지에 걸친 적용 예시는 가상 인물과 가상 경력으로 구성했다. [PDF 보기](./assets/resume-content-example.pdf) · [HTML 소스](./assets/resume-content-example.html)
 
 ## 1. 목적
 
@@ -43,7 +43,7 @@ A4 이력서의 레이아웃과 인쇄 규격이다. 두 페이지에 걸친 적
 
 ## 3. Skeleton
 
-### v31 시안
+### v32 시안
 
 ![시그니처 배경을 적용한 가상 이력서 첫 페이지](./assets/resume-content-example.png)
 
@@ -269,6 +269,21 @@ A4 이력서의 레이아웃과 인쇄 규격이다. 두 페이지에 걸친 적
 
 ## 7. Acceptance Criteria
 
+| 가독성 검수 | 확인 방법 |
+|---|---|
+| 위·왼쪽과 소제목을 훑어보기 (F / Layer-cake) | 상단에서 직무를 찾고 회사명, 그룹 제목, 굵은 첫 구절만 읽어 대표 기여를 식별한다. |
+| 특정 성과 찾기 (Spotted) | 목표 수치를 찾은 뒤 같은 항목에서 대상과 조건을 읽을 수 있는지 확인한다. |
+| 근접성 (Gestalt) | 본문 행간 21px, 목록 항목 사이 6px, 그룹 간 24px, 섹션 간 40px에서 어떤 문장이 어느 제목에 속하는지 살핀다. |
+| 축소·흐림 (Squint Test) | 섹션과 업무 그룹을 구분할 수 있는지 보고, 두 배경 시그니처가 본문보다 먼저 눈에 들어오는지 확인한다. |
+| 명도 대비 | 흰 용지와 시그니처 배경 위의 일반 텍스트를 각각 계산한다. 아래 기준값과 출력 색상을 대조한다. |
+
+| 텍스트 | 흰 용지 `#FFFFFF` | 배경 시그니처 `#F7F7F7` |
+|---|---:|---:|
+| 본문 `#171717` | 17.93:1 | 16.73:1 |
+| 보조 글자 `#6B6B6B` | 5.33:1 | 4.97:1 |
+
+검수에는 [F 패턴](https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/), [Layer-cake 패턴](https://www.nngroup.com/articles/layer-cake-pattern-scanning/), [W3C 일반 텍스트 명도 대비](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html)를 참고한다. 탐색·축소 검사는 자체 정성 검수다. 실제 채용 담당자의 시선 추적, PDF 접근성 인증, 실물 인쇄는 별도의 검증이 필요하다.
+
 - [ ] 각 페이지에 S2-A 시그니처 배경이 같은 좌표로 표시되고 본문과 푸터가 그 위에 읽힌다.
 - [ ] 보조 텍스트와 배경이 겹치는 곳에서도 대비가 4.5:1 이상이다.
 - [ ] 12컬럼 기준선에 헤더, 회사명/기간, 스킬, 푸터가 정렬된다.
@@ -296,6 +311,10 @@ A4 이력서의 레이아웃과 인쇄 규격이다. 두 페이지에 걸친 적
 - [ ] PDF 텍스트 추출 순서, 링크, 폰트, 페이지 번호가 정상이다.
 
 ## 8. 시안 검증 기록
+
+### v32 · 2026-12-08
+
+기술 스택을 6개 분류로 구성한 가상 예시 HTML과 PDF를 제공한다. 공개 HTML의 마커는 정적 인라인 SVG로 렌더링하며 숫자는 기본 조판을 사용한다. [v32 교차 검증 기록](./resume-crosscheck-v32.md)에서 실제 시안과 공개 시안의 차이, PDF와 여백 검증 결과를 확인할 수 있다.
 
 ### v31 · 2026-12-07
 
