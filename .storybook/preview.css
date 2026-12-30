@@ -1,0 +1,47 @@
+:root.dark { color-scheme: dark }
+body.sb-show-main { background: var(--cg-background); color: var(--cg-foreground) }
+.cg {
+  max-width: 46rem;
+  padding: clamp(1rem, 5vw, 3rem);
+  margin-inline: auto;
+  font: 400 1rem/1.5 var(--cg-font);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.cg .brand, .cg .links { display: flex; flex-wrap: wrap; gap: 12px; align-items: center }
+.cg .brand { justify-content: space-between; font-weight: 600; font-size: 14px }
+.cg .brand span, .cg code { color: var(--cg-muted-foreground); font-size: 13px; font-weight: 400 }
+.cg h1 { font-size: 1.5rem; margin: 32px 0 16px }
+.cg h1, .cg h2, .cg strong { font-weight: 600 }
+.cg h2, .cg h3 { display: flex; align-items: center; gap: calc(2 * var(--cg-unit)); margin: 16px 0 8px }
+.cg h2 { font-size: 1.125rem }
+.cg h3 { font-size: 1rem; font-weight: 500 }
+.cg p { margin: 8px 0 24px }
+.cg a { color: inherit; text-decoration: underline 1px; text-underline-offset: 2px; font-size: .875rem }
+.cg .symbols, .cg .colors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; margin: 0 0 32px; padding: 0 }
+.cg figure { display: grid; justify-items: center; gap: 16px; background: var(--cg-muted); padding: 24px 12px; margin: 0 }
+.cg figcaption { font-size: .875rem }
+.cg figcaption code { color: inherit; margin-left: 8px }
+.cg .symbol {
+  display: block;
+  flex: none;
+  width: var(--cg-section-marker);
+  aspect-ratio: 1;
+  background: var(--cg-primary);
+  mask: url("../assets/design-system/assets/signature.svg") center / contain no-repeat;
+}
+.cg .content {
+  width: var(--cg-content-marker);
+  background: var(--cg-muted-foreground);
+  mask-image: url("../assets/design-system/assets/content-marker.svg");
+}
+.cg .large { width: 72px }
+.cg .divider { border-top: 1px solid var(--cg-border); position: relative }
+.cg .divider::before { content: ""; position: absolute; top: -1.5px; background: var(--cg-primary); width: 28px; height: 2px; border-radius: 1px }
+.cg .colors li, .cg .sample { display: flex; gap: 16px; align-items: center }
+.cg .colors span { width: 44px; height: 44px; flex: none; border: 1px solid var(--cg-border) }
+.cg .colors code { display: block }
+.cg .sample { padding-block: 16px; border-bottom: 1px solid var(--cg-border) }
+.cg .sample code { min-width: 44px }
+.cg .space { padding-block: 10px }
+.cg .space span { height: 16px; border-inline: 16px solid var(--cg-primary); background: var(--cg-muted); box-sizing: content-box }
