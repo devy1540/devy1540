@@ -1,0 +1,26 @@
+{
+  "name": "circular-geometric",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.17.0",
+  "scripts": {
+    "storybook": "storybook dev -p 6007 --no-open --disable-telemetry",
+    "preview:system": "node .storybook/preview-system.mjs",
+    "check": "tsc --noEmit",
+    "build:storybook": "pnpm check && storybook build --disable-telemetry && node .storybook/verify.mjs",
+    "test:composition": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@storybook/react-vite": "10.6.11",
+    "@types/node": "25.5.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "storybook": "10.6.11",
+    "typescript": "5.8.3",
+    "vite": "8.1.7"
+  }
+}
